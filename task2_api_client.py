@@ -16,7 +16,7 @@ def get_fallback_documents():
             "doc_id": 101,
             "title": "Introduction to Artificial Intelligence",
             "content": "Artificial Intelligence allows machines to perform tasks that normally require human intelligence.",
-            "word_count": 14
+            "word_count": 12
         },
         {
             "doc_id": 102,
@@ -37,7 +37,7 @@ def fetch_posts():
 
         posts = response.json()
 
-        logging.info("API request successfull.")
+        logging.info("API request successful.")
 
         documents = []
 
